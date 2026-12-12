@@ -1,4 +1,4 @@
-# nmap-parser
+# recon-parser-util
 
 Turns messy nmap and gobuster output into a clean per-host summary.
 
@@ -29,8 +29,8 @@ Summary: 1 host(s), 1 up, 2 open port(s), 2 web finding(s), 0 warning(s)
 You only need Python 3.
 
 ```bash
-git clone https://github.com/9ineIX/recon-parser-uti.git
-cd nmap-parser
+git clone https://github.com/9ineIX/recon-parser-util.git
+cd recon-parser-util
 chmod +x recon-parser-util.py
 ```
 
