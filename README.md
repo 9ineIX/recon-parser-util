@@ -29,7 +29,7 @@ Summary: 1 host(s), 1 up, 2 open port(s), 2 web finding(s), 0 warning(s)
 You only need Python 3.
 
 ```bash
-git clone https://github.com/9ineIX/nmap-parser.git
+git clone https://github.com/9ineIX/recon-parser-uti.git
 cd nmap-parser
 chmod +x recon-parser-util.py
 ```
